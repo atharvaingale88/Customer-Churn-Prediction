@@ -5,7 +5,7 @@ App Demo:
 
   In the highly competitive telecommunications industry, customers have multiple service providers to choose from and can easily switch between them. As a result, telecom companies experience an annual churn rate ranging from 15% to 25%.
 
-### **Why is Customer Churn so important?**
+## **Why is Customer Churn so important?**
 
   Customer churn is a critical business metric because retaining existing customers is significantly more cost-effective than acquiring new ones.
 
@@ -18,7 +18,7 @@ App Demo:
   To detect early warning signs of churn, companies must develop a comprehensive view of customer interactions across   multiple channels. By addressing churn effectively, organizations can not only maintain their competitive position but also achieve sustainable growth. A larger and more loyal customer base reduces onboarding costs and increases overall profitability. Therefore, reducing customer attrition and implementing efficient retention strategies are central to business success.
 
 ## Final Customer Churn Prediction Web App
-
+<img src=https://github.com/atharvaingale88/Customer-Churn-Prediction/blob/main/Images/Web%20App.png>
 
 ## Objectives:
 
@@ -39,28 +39,55 @@ App Demo:
 
 ## Exploratory Data Analysis (EDA)
 
-
 > Approximately 26.6% of customers churned, indicating a relatively high attrition rate.
+
+<p align="center">
+<img src="https://github.com/atharvaingale88/Customer-Churn-Prediction/blob/main/Images/gender.png" width="600" height="300"/>
+</p>
 
 > Gender does not have a significant impact on churn likelihood.
 
+<p align="center">
+<img src="https://github.com/atharvaingale88/Customer-Churn-Prediction/blob/main/Images/Contract.png" width="600" height="300"/>
+</p>
+
 > Customers on month-to-month contracts exhibit substantially higher churn compared to those on one-year or two-year contracts.
 
-> A large proportion of churned customers use Electronic Check as their payment method.
+<p align="center">
+<img src="https://github.com/atharvaingale88/Customer-Churn-Prediction/blob/main/Images/PaymentMethod.png" width="600" height="300"/>
+</p>
 
+> A large proportion of churned customers use Electronic Check as their payment method.
 > Customers using Credit Card (automatic), Bank Transfer (automatic), or Mailed Check are less likely to churn.
 
-> Customers subscribed to Fiber Optic internet service show a higher churn rate, suggesting potential dissatisfaction with service quality or pricing.
+<p align="center">
+<img src="https://github.com/atharvaingale88/Customer-Churn-Prediction/blob/main/Images/InternetService.png" width="600" height="300"/>
+</p>
 
+> Customers subscribed to Fiber Optic internet service show a higher churn rate, suggesting potential dissatisfaction with service quality or pricing.
 > DSL users, while forming a larger portion of the customer base, demonstrate comparatively lower churn rates.
+
+<p align="center">
+<img src="https://github.com/atharvaingale88/Customer-Churn-Prediction/blob/main/Images/Dependents.png" width="600" height="300"/>
+</p>
 
 > Customers without dependents are more likely to churn than those with dependents.
 
-> Although senior citizens represent a small portion of the customer base, they have a disproportionately higher churn rate.
+<p align="center">
+<img src="https://github.com/atharvaingale88/Customer-Churn-Prediction/blob/main/Images/PaperlessBilling.png" width="600" height="300"/>
+</p>
 
 > Customers enrolled in paperless billing show higher churn tendencies.
 
+<p align="center">
+<img src="https://github.com/atharvaingale88/Customer-Churn-Prediction/blob/main/Images/MonthlyCharges.png" width="600" height="300"/>
+</p>
+
 > Higher monthly charges are strongly correlated with increased churn probability.
+
+<p align="center">
+<img src="https://github.com/atharvaingale88/Customer-Churn-Prediction/blob/main/Images/Tenure.png" width="600" height="300"/>
+</p>
 
 > New customers (low tenure) are significantly more likely to churn than long-term customers.
 
@@ -72,7 +99,7 @@ XGBoost classifier was trained and optimized because it has given better f1 scor
 
 Model Performance
 
-- F1 Score: 0.63
+- F1 Score: 0.62
 
 - ROC-AUC: 0.84
 
@@ -125,16 +152,20 @@ The final churn prediction model is deployed as an interactive web application, 
 
 ## How to Run
 
-- Clone the Repository
-git clone <https://github.com/atharvaingale88/customer-churn-prediction.git>
-cd customer-churn-prediction
+#### Clone the Repository
 
-- Create Virtual Environment
-python -m venv venv
-source venv/bin/activate  # Windows: venv\Scripts\activate
+- git clone <https://github.com/atharvaingale88/customer-churn-prediction.git>
+- cd customer-churn-prediction
 
-- Install Dependencies
-pip install -r requirements.txt
+#### Create Virtual Environment
 
-- Run the Application
-uvicorn app:app --reload
+- python -m venv venv
+- source venv/bin/activate  # Windows: venv\Scripts\activate
+
+#### Install Dependencies
+
+- pip install -r requirements.txt
+
+#### Run the Application
+
+- uvicorn app:app --reload
